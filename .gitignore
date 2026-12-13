@@ -1,0 +1,38 @@
+# Local or generated files that should not be tracked.
+
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*~
+.DS_Store
+*.tmp
+*.log
+*.zwc
+.zcompdump*
+
+# Secrets and machine-local configuration.
+.env
+.env.*
+**/settings_backup.json
+**/.secrets/**
+*.token
+*.secret
+*.key
+*.pem
+*.local
+
+# Editor/IDE state.
+.vscode/
+
+# Generated dependency/cache state.
+**/node_modules/
+**/__pycache__/
+*.pyc
+.cache/
+
+# Recovery or transient backup material inside the repository.
+backups/
+/*.md
+!/README.md
