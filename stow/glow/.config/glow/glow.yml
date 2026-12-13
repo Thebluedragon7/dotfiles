@@ -1,0 +1,11 @@
+# Glow configuration.
+style: "dark"
+mouse: true
+pager: false
+width: 100
+all: false
+showLineNumbers: false
+preserveNewLines: false
+images: true
+imageMaxRows: 20
+loadRemoteImages: false

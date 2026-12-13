@@ -1,0 +1,57 @@
+[
+  {
+    "label": "System: Resource monitor (bottom)",
+    "command": "kitty --class=\"zed-floating-popup\" -e btm",
+    "reveal": "always",
+  },
+  {
+    "label": "Docker: Spin up stack",
+    "command": "docker compose up -d || docker-compose up -d",
+    "reveal": "always",
+  },
+  {
+    "label": "Docker: Tear down stack",
+    "command": "docker compose down || docker-compose down",
+    "reveal": "always",
+  },
+  {
+    "label": "Python: Run current script",
+    "command": "python3 \"$ZED_FILE\"",
+    "reveal": "always",
+  },
+  {
+    "label": "LazyGit",
+    "command": "lazygit",
+    "env": {},
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "never",
+    "shell": "system",
+    "tags": [],
+  },
+  {
+    "label": "PIO: Build",
+    "command": "pio run",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+  },
+  {
+    "label": "PIO: Upload & Monitor",
+    "command": "pio run -t upload -t monitor",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+  },
+  {
+    "label": "PIO: Serial Monitor",
+    "command": "pio device monitor",
+    "use_new_terminal": true,
+  },
+  {
+    "label": "PIO: Generate ClangDB (for Zed Intellisense)",
+    "command": "pio run -t compiledb",
+    "use_new_terminal": false,
+  },
+]

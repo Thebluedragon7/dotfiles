@@ -1,0 +1,81 @@
+# Get editor completions based on the config schema
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+right_format = "$battery_status$time"
+
+# Keep a simple > prompt character.
+[character]
+success_symbol = "[>](bold green)"
+error_symbol = "[✗](bold red)"
+
+# Disable the package module, hiding it from the prompt completely
+[package]
+disabled = true
+
+[bun]
+format = "via [\ue76f $version](bold green) "
+
+[dart]
+format = "via [\ue798 $version](bold red) "
+
+[java]
+symbol = "\ue738 "
+
+[kotlin]
+symbol = "\ue634 "
+
+[nodejs]
+format = "via [\ue718 $version](bold green) "
+
+[python]
+symbol = "\ue73c "
+
+[ruby]
+symbol = "\ue739 "
+
+[rust]
+format = "via [\ue7a8 $version](bold red) "
+
+[git_branch]
+symbol = "\ue0a0 "
+
+[git_commit]
+commit_hash_length = 4
+tag_symbol = "\uf02b "
+
+[git_status]
+format = "([$all_status$ahead_behind]($style))"
+style = "bold"
+conflicted = "[\uf071](bold red) "
+ahead = "[\uf062${count}](bold green) "
+behind = "[${count}\uf063](bold red) "
+diverged = "[\uf0ec](bold yellow) [\uf062${ahead_count}](bold green) [\uf063${behind_count}](bold red) "
+up_to_date = "[\uf00c](bold green) "
+untracked = "[\uf128](bold cyan) "
+stashed = "[\uf187](bold yellow) "
+modified = "[\uf044](bold yellow) "
+staged = "[\uf067${count}](bold green) "
+renamed = "[\uf0c5](bold blue) "
+deleted = "[\uf014](bold red) "
+
+[directory]
+read_only = "\uf023 "
+
+[cmd_duration]
+min_time = 500
+
+[time]
+disabled = false
+time_format = "%I:%M %p"
+format = "[$time]($style) "
+style = "bold cyan"
+
+[custom.battery_status]
+command = 'for b in /sys/class/power_supply/BAT*; do [ -r "$b/capacity" ] && cat "$b/capacity" && exit 0; done'
+when = '! grep -qx 1 /sys/class/power_supply/*/online 2>/dev/null'
+format = "[\U000F0083 $output%]($style) "
+style = "bold yellow"
+
+[battery]
+disabled = true

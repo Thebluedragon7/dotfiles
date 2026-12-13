@@ -1,0 +1,93 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-y": "editor::Redo",
+      "ctrl-z": "editor::Undo",
+      // New Line
+      "shift-enter": "editor::NewlineBelow",
+      // Move Line Up
+      "alt-up": "editor::MoveLineUp",
+      "alt-down": "editor::MoveLineDown",
+
+      // Assistant
+      "ctrl-.": "assistant::InlineAssist",
+
+      // Switch to next/previous tab
+      "alt-left": "pane::ActivatePreviousItem",
+      "alt-right": "pane::ActivateNextItem",
+
+      // Split pane
+      "ctrl-space \\": "pane::SplitVertical",
+      "ctrl-space _": "pane::SplitHorizontal",
+
+      // Close panes
+      "ctrl-'": "pane::CloseAllItems",
+      "ctrl-\"": [
+        "pane::CloseInactiveItems",
+        {
+          "close_pinned": false
+        }
+      ],
+
+      // Move between panes
+      "alt-shift-left": "workspace::ActivatePaneLeft",
+      "alt-shift-right": "workspace::ActivatePaneRight",
+      "alt-shift-up": "workspace::ActivatePaneUp",
+      "alt-shift-down": "workspace::ActivatePaneDown"
+    }
+  },
+  {
+    "context": "!AcpThread > Editor && mode == full",
+    "bindings": {
+      "alt-shift-enter": "assistant::InlineAssist"
+    }
+  },
+  {
+    "context": "!AcpThread > Editor && mode == full",
+    "unbind": {
+      "ctrl-enter": "assistant::InlineAssist"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-shift-enter": "assistant::InlineAssist"
+    }
+  },
+  {
+    "context": "Terminal",
+    "unbind": {
+      "ctrl-enter": "assistant::InlineAssist"
+    }
+  },
+  {
+    "bindings": {
+      "alt-|": "pane::SplitAndMoveRight"
+    }
+  },
+  {
+    "bindings": {
+      "alt-_": "pane::SplitAndMoveDown"
+    }
+  },
+  {
+    "context": "Editor && mode == full",
+    "unbind": {
+      "ctrl-p": "editor::ShowSignatureHelp"
+    }
+  }
+]

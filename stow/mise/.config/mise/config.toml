@@ -1,0 +1,16 @@
+# Prepared mise configuration. This package is not deployed; the active
+# ~/.config/mise/config.toml is a regular file.
+
+[tools]
+node = ["24", "26"]
+pnpm = "12.28.0"
+bun = "1.4.5"
+python = "3.14.10"
+uv = "0.13.10"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+idiomatic_version_file_disable_files = ["node:package.json"]
+auto_install = false
+not_found_auto_install = false
+activate_aggressive = true
