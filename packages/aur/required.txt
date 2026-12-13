@@ -1,0 +1,1 @@
+# No confirmed AUR package is required for manual setup.

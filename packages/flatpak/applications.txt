@@ -1,0 +1,27 @@
+# Installed Flatpak applications.
+# All applications are system scope and originate from flathub.
+# This is an opt-in reference inventory, not a default installation.
+app.authpass.AuthPass
+ar.com.tuxguitar.TuxGuitar
+be.alexandervanhee.gradia
+com.github.johnfactotum.Foliate
+com.github.tchx84.Flatseal
+com.mattjakeman.ExtensionManager
+com.play0ad.zeroad
+com.slack.Slack
+io.github.dimtpap.coppwr
+io.github.giantpinkrobots.flatsweep
+io.github.totoshko88.RustConn
+io.gitlab.news_flash.NewsFlash
+io.kapsa.drive
+it.mijorus.gearlever
+me.iepure.devtoolbox
+no.mifi.losslesscut
+org.audacityteam.Audacity
+org.blender.Blender
+org.kde.kdenlive
+org.libreoffice.LibreOffice
+org.nickvision.tubeconverter
+org.pgadmin.pgadmin4
+org.qbittorrent.qBittorrent
+studio.planetpeanut.Bobby

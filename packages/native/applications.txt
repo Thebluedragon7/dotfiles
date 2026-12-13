@@ -1,0 +1,38 @@
+# Reference list: native GUI and command-line applications.
+# Official repositories only. Manual opt-in only; not a core desktop
+# requirement.
+baobab
+bottom
+decibels
+evince
+fastfetch
+firefox-developer-edition
+fretboard
+glow
+gnome-calculator
+gnome-calendar
+gnome-characters
+gnome-clocks
+gnome-contacts
+gnome-disk-utility
+gnome-font-viewer
+gnome-logs
+gnome-maps
+gnome-photos
+gnome-system-monitor
+gnome-text-editor
+gnome-weather
+gping
+kicad
+loupe
+nmap
+obsidian
+papers
+ppsspp
+scrcpy
+shotcut
+tealdeer
+vlc
+vlc-plugins-all
+yt-dlp
+zed

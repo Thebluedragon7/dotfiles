@@ -1,0 +1,26 @@
+# Reference list: core native packages for an Arch/GNOME workstation.
+# Official repositories only. Manual installation only; this is not an installer.
+# Installed versions are recorded in docs/package-inventory.md.
+base
+bat
+dialog
+direnv
+fzf
+git
+kitty
+lsd
+mise
+neovim
+rsync
+starship
+stow
+thefuck
+tmux
+ttf-firacode-nerd
+unzip
+wget
+wl-clipboard
+zoxide
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting

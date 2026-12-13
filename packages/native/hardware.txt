@@ -1,0 +1,24 @@
+# Machine-specific hardware reference list. Review manually before any
+# installation. This reflects an AMD/LTS/GRUB/LVM workstation class; do not
+# treat it as a generic profile.
+amd-ucode
+dmidecode
+dosfstools
+efibootmgr
+fwupd
+grub
+linux-firmware
+linux-lts
+linux-lts-headers
+lvm2
+mesa
+mesa-utils
+mokutil
+mtools
+ntfs-3g
+os-prober
+powertop
+usbutils
+vulkan-radeon
+wireless_tools
+wpa_supplicant

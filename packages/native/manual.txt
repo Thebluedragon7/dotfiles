@@ -1,0 +1,19 @@
+# Manual, protected, deprecated, or transitional native packages.
+# Never install these automatically; review each one.
+#
+# Deprecated/manual:
+bpytop
+#
+# Protected or environment-specific:
+ly
+net-tools
+netctl
+#
+# Transitional runtimes:
+nvm
+pyenv
+#
+# Purpose requires explicit review:
+pm2
+postgresql-libs
+python-pip

@@ -1,0 +1,4 @@
+# Confirmed AUR optional packages only. Manual installation only.
+# A package belongs here only after its installed origin is established from
+# local evidence. Probable AUR packages remain in packages/foreign/provenance.md.
+android-studio

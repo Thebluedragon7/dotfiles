@@ -1,0 +1,20 @@
+# Reference list: native development tooling for an Arch workstation.
+# Official repositories only. Manual installation only. Project-specific tools
+# are in manual.txt.
+base-devel
+clang
+cmake
+docker
+docker-compose
+github-cli
+glab
+lazygit
+libvips
+mkcert
+mono
+mono-msbuild
+platformio-core
+platformio-core-udev
+python-pyserial
+rustup
+task

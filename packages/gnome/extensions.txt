@@ -1,0 +1,53 @@
+# GNOME extension inventory
+# Format: scope<TAB>enabled<TAB>uuid<TAB>name<TAB>version<TAB>source
+# Scope values: user, system, missing.
+# "missing" means enabled in gsettings but no installed extension directory.
+# disable-user-extensions is false.
+#
+# Installed user extensions (all enabled)
+user	true	appindicatorsupport@rgcjonas.gmail.com	AppIndicator and KStatusNotifierItem Support	66	https://github.com/ubuntu/gnome-shell-extension-appindicator
+user	true	arcmenu@arcmenu.com	ArcMenu	74	https://gitlab.com/arcmenu/ArcMenu
+user	true	blur-my-shell@aunetx	Blur my Shell	78	https://github.com/aunetx/blur-my-shell
+user	true	burn-my-windows@schneegans.github.com	Burn My Windows	49	https://github.com/Schneegans/Burn-My-Windows
+user	true	caffeine@patapon.info	Caffeine	61	https://github.com/eonpatapon/gnome-shell-extension-caffeine
+user	true	dash-to-dock@micxgx.gmail.com	Dash to Dock	111	https://ubuntu.github.io/dash-to-dock/
+user	true	gsconnect@andyholmes.github.io	GSConnect	74	https://github.com/GSConnect/gnome-shell-extension-gsconnect/wiki
+user	true	night-light-slider-updated@vilsbeg.codeberg.org	Night Light Slider Updated	17	https://codeberg.org/vilsbeg/night-light-slider-updated
+user	true	transparent-top-bar@ftpix.com	Transparent Top Bar (Adjustable transparency)	28	https://github.com/lamarios/gnome-shell-extension-transparent-top-bar
+#
+# Installed system extensions from gnome-shell-extensions 51.0-1
+system	true	system-monitor@gnome-shell-extensions.gcampax.github.com	System Monitor	-	gnome-shell-extensions 51.0-1
+system	false	apps-menu@gnome-shell-extensions.gcampax.github.com	Apps Menu	-	gnome-shell-extensions 51.0-1
+system	false	auto-move-windows@gnome-shell-extensions.gcampax.github.com	Auto Move Windows	-	gnome-shell-extensions 51.0-1
+system	false	drive-menu@gnome-shell-extensions.gcampax.github.com	Removable Drive Menu	-	gnome-shell-extensions 51.0-1
+system	false	launch-new-instance@gnome-shell-extensions.gcampax.github.com	Launch New Instance	-	gnome-shell-extensions 51.0-1
+system	false	light-style@gnome-shell-extensions.gcampax.github.com	Light Style	-	gnome-shell-extensions 51.0-1
+system	false	native-window-placement@gnome-shell-extensions.gcampax.github.com	Native Window Placement	-	gnome-shell-extensions 51.0-1
+system	false	places-menu@gnome-shell-extensions.gcampax.github.com	Places Status Indicator	-	gnome-shell-extensions 51.0-1
+system	false	screenshot-window-sizer@gnome-shell-extensions.gcampax.github.com	Screenshot Window Sizer	-	gnome-shell-extensions 51.0-1
+system	false	status-icons@gnome-shell-extensions.gcampax.github.com	Status Icons	-	gnome-shell-extensions 51.0-1
+system	false	user-theme@gnome-shell-extensions.gcampax.github.com	User Themes	-	gnome-shell-extensions 51.0-1
+system	false	window-list@gnome-shell-extensions.gcampax.github.com	Window List	-	gnome-shell-extensions 51.0-1
+system	false	windowsNavigator@gnome-shell-extensions.gcampax.github.com	Window Navigator	-	gnome-shell-extensions 51.0-1
+system	false	workspace-indicator@gnome-shell-extensions.gcampax.github.com	Workspace Indicator	-	gnome-shell-extensions 51.0-1
+#
+# Enabled in gsettings but no installed extension directory.
+# Recorded separately; do not repair or reproduce automatically.
+missing	true	openweather-extension@jenslody.de	OpenWeather	121	vendored, not installed
+missing	true	Hide_Activities@shay.shayel.org	unknown	-	not installed
+missing	true	nepali-date@biplab	unknown	-	not installed
+missing	true	weatherornot@somepaulo.github.io	unknown	-	not installed
+missing	true	trayIconsReloaded@selfmade.pl	unknown	-	not installed
+missing	true	eepresetselector@ulville.github.io	unknown	-	not installed
+missing	true	custom-command-toggle@storageb.github.com	unknown	-	not installed
+missing	true	openweather-extension@penguin-teal.github.io	unknown	-	not installed
+missing	true	advanced-weather@sanjai.com	unknown	-	not installed
+missing	true	voluble@quantiusbenignus.local	unknown	-	not installed
+missing	true	top-panel-genmon-vpnip@cyberol.codes	unknown	-	not installed
+missing	true	IP-Finder@linxgem33.com	unknown	-	not installed
+missing	true	day-progress@arcaege.github.io	unknown	-	not installed
+missing	true	firefox-profiles@arnaud.work	unknown	-	not installed
+missing	true	todoit@wassimbj.github.io	unknown	-	not installed
+missing	true	nepali-calendar-gs-extension@subashghimire.info.np	unknown	-	not installed
+missing	true	quick-settings-audio-panel@rayzeq.github.io	unknown	-	not installed
+missing	true	transparent-window-moving@noobsai.github.com	Transparent Window Moving	13	vendored, not installed

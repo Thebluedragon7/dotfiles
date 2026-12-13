@@ -1,0 +1,44 @@
+# Reference list: native desktop components for an Arch/GNOME workstation.
+# Official repositories only. Manual installation only. Does not include the
+# display manager (manual.txt) or hardware-specific packages (hardware.txt).
+appmenu-gtk-module
+bluez-utils
+brightnessctl
+cups
+flatpak
+gnome-backgrounds
+gnome-browser-connector
+gnome-color-manager
+gnome-control-center
+gnome-menus
+gnome-remote-desktop
+gnome-shell-extensions
+gnome-software
+gnome-tweaks
+gnome-user-docs
+gnome-user-share
+grilo-plugins
+gvfs
+gvfs-afc
+gvfs-goa
+gvfs-gphoto2
+gvfs-mtp
+gvfs-nfs
+gvfs-smb
+localsearch
+malcontent
+nautilus
+networkmanager
+networkmanager-openvpn
+noto-fonts
+noto-fonts-cjk
+openvpn
+orca
+pipewire-pulse
+power-profiles-daemon
+rygel
+sushi
+ttf-dejavu
+wayland
+xdg-user-dirs-gtk
+yelp
