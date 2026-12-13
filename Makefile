@@ -4,7 +4,7 @@ SHELL := /bin/bash
 
 help:
 	@printf '%s\n' \
-		'arch-dotfiles targets:' \
+		'dotfiles targets:' \
 		'  make help    Show this help.' \
 		'  make check   Run repository-only syntax and consistency checks.' \
 		'  make tree    Print the prepared Stow tree.' \

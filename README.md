@@ -1,4 +1,4 @@
-# arch-dotfiles
+# dotfiles
 
 User-level dotfiles for an Arch Linux GNOME workstation, managed with GNU Stow.
 Package inventories under `packages/` are **reference lists only**. This

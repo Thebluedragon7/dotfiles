@@ -3,6 +3,9 @@
 These files are preserved historical artifacts. They are **not supported** and
 must **never be executed**.
 
+The path references inside the archived scripts still use the former
+`~/arch-dotfiles` checkout name. They are historical and must not be run.
+
 Archived scripts:
 
 ```text
