@@ -76,6 +76,7 @@ Global options are in `config/options.lua`; filetype-specific indentation is in
 | `]c` / `[c` | Next / previous git hunk |
 | `<leader>gs/gr/gp/gb` | Stage / reset / preview / blame hunk |
 | `<C-h/j/k/l>` | Move between windows |
+| `<C-space>` / `<C-backspace>` | Expand / shrink Treesitter selection |
 
 Press `<Space>` and pause to see the `which-key` groups.
 
@@ -134,10 +135,19 @@ uses:
 ## Treesitter
 
 Treesitter provides parsing, highlighting, indentation, and incremental
-selection. The desired parsers are listed in `plugins/treesitter.lua` and are
-installed by `nvim-treesitter` when it first loads. Add a language to that list
-and run `:TSInstall <language>` if you do not want to wait for the next load.
-Use `:TSUpdate` to update installed parsers.
+selection. This config uses nvim-treesitter's `main` branch, which targets
+Neovim 0.12+ and only manages parsers and queries; the features themselves use
+Neovim's built-in `vim.treesitter` API.
+
+The parser list is in `plugins/treesitter.lua`. Missing parsers are installed
+asynchronously when the plugin loads, and parsers live in
+`~/.local/share/nvim/site`. Add a language to the list and run
+`:TSInstall <language>` to install it immediately, or `:TSUpdate` to update
+installed parsers. The `tree-sitter` CLI (0.26.1 or newer) must be on `PATH`
+for `:TSInstall` and `:TSUpdate`.
+
+Incremental selection is mapped to `<C-space>` (expand) and `<C-backspace>`
+(shrink).
 
 ## Markdown preview
 

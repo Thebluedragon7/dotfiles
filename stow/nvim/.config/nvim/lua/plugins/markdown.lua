@@ -6,7 +6,7 @@
 -- images and external diagrams.
 return {
   "MeanderingProgrammer/render-markdown.nvim",
-  ft = { "markdown" },
+  event = { "BufReadPre", "BufNewFile" },
   dependencies = {
     "nvim-treesitter/nvim-treesitter",
     "nvim-tree/nvim-web-devicons",
@@ -14,18 +14,26 @@ return {
   opts = {
     completions = { lsp = { enabled = true } },
   },
-  keys = {
-    {
-      "<leader>mp",
-      "<cmd>RenderMarkdown toggle<cr>",
-      ft = "markdown",
-      desc = "Toggle Markdown rendering",
-    },
-    {
-      "<leader>mP",
-      "<cmd>RenderMarkdown preview<cr>",
-      ft = "markdown",
-      desc = "Markdown preview in side buffer",
-    },
-  },
+  config = function()
+    local map = vim.keymap.set
+
+    local function set_maps(buf)
+      map("n", "<leader>mp", "<cmd>RenderMarkdown toggle<cr>", {
+        buffer = buf,
+        desc = "Toggle Markdown rendering",
+      })
+      map("n", "<leader>mP", "<cmd>RenderMarkdown preview<cr>", {
+        buffer = buf,
+        desc = "Markdown preview in side buffer",
+      })
+    end
+
+    vim.api.nvim_create_autocmd("FileType", {
+      group = vim.api.nvim_create_augroup("render_markdown_maps", { clear = true }),
+      pattern = "markdown",
+      callback = function(args)
+        set_maps(args.buf)
+      end,
+    })
+  end,
 }

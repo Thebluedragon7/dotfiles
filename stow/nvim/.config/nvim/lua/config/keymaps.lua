@@ -11,6 +11,14 @@ map("n", "<leader>q", "<cmd>quit<cr>", vim.tbl_extend("force", opts, { desc = "Q
 map("n", "<leader>Q", "<cmd>qa<cr>", vim.tbl_extend("force", opts, { desc = "Quit Neovim" }))
 map("n", "<Esc>", "<cmd>nohlsearch<cr>", vim.tbl_extend("force", opts, { desc = "Clear search highlight" }))
 
+-- Treesitter incremental selection.
+map({ "n", "x" }, "<C-space>", function()
+  vim.treesitter.select("parent")
+end, vim.tbl_extend("force", opts, { desc = "Expand Treesitter selection" }))
+map({ "n", "x" }, "<C-backspace>", function()
+  vim.treesitter.select("child")
+end, vim.tbl_extend("force", opts, { desc = "Shrink Treesitter selection" }))
+
 -- Window navigation.
 map("n", "<C-h>", "<C-w>h", vim.tbl_extend("force", opts, { desc = "Window left" }))
 map("n", "<C-j>", "<C-w>j", vim.tbl_extend("force", opts, { desc = "Window down" }))
