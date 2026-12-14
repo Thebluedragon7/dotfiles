@@ -132,15 +132,10 @@ uses:
 ## Treesitter
 
 Treesitter provides parsing, highlighting, indentation, and incremental
-selection. Parsers are **not** downloaded automatically; install what you need:
-
-```vim
-:TSInstall lua typescript tsx python rust go
-:TSUpdate
-```
-
-The list of desired parsers is in `plugins/treesitter.lua`. Add a parser there
-and run `:TSInstall <language>`.
+selection. The desired parsers are listed in `plugins/treesitter.lua` and are
+installed by `nvim-treesitter` when it first loads. Add a language to that list
+and run `:TSInstall <language>` if you do not want to wait for the next load.
+Use `:TSUpdate` to update installed parsers.
 
 ## Formatting
 
