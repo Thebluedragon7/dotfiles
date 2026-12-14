@@ -17,16 +17,13 @@
     "show": "always",
   },
   "code_lens": "on",
-  "vim": {
-    "toggle_relative_line_numbers": false,
-  },
   "auto_signature_help": true,
   "show_signature_help_after_edits": true,
   "relative_line_numbers": "disabled",
   "inlay_hints": {
     "enabled": true,
   },
-  "preferred_line_length": 140,
+  "preferred_line_length": 100,
   "soft_wrap": "bounded",
   "code_actions_on_format": {
     "source.fixAll.biome": true,
@@ -35,27 +32,6 @@
   "format_on_save": "on",
   "formatter": "language_server",
   "lsp": {
-    "vtsls": {
-      "settings": {
-        "typescript": {
-          "updateImportsOnFileMove": {
-            "enabled": "always",
-          },
-          "preferences": {
-            "importModuleSpecifier": "non-relative",
-          },
-        },
-        "javascript": {
-          "updateImportsOnFileMove": {
-            "enabled": "always",
-          },
-          "preferences": {
-            "importModuleSpecifier": "non-relative",
-          },
-        },
-      },
-      "enable_lsp_tasks": true,
-    },
     "typescript-ls": {
       "initialization_options": {
         "preferences": {
@@ -77,7 +53,7 @@
           "name": "biome",
         },
       },
-      "language_servers": ["biome", "typescript-ls", "!vtsls", "!typescript-language-server"],
+      "language_servers": ["biome", "typescript-ls"],
     },
     "TypeScript": {
       "formatter": {
@@ -85,7 +61,7 @@
           "name": "biome",
         },
       },
-      "language_servers": ["biome", "typescript-ls", "!vtsls", "!typescript-language-server"],
+      "language_servers": ["biome", "typescript-ls"],
     },
     "CSS": {
       "formatter": {
