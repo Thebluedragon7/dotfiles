@@ -12,6 +12,7 @@
 - `system/ly/README.md` — LY reference policy and sanitized example.
 - `system/ly/config.example.ini` — sanitized LY configuration reference.
 - `stow/README.md` — Stow package rules.
+- `stow/nvim/README.md` — Neovim configuration layout, keymaps, LSP/Mason, and formatting.
 - `archive/README.md` — archived installers and legacy configurations.
 
 ## Reproducibility note

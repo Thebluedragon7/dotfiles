@@ -130,3 +130,4 @@ treat package names as immutable version pins.
 - `system/ly/README.md` — LY reference policy and sanitized example.
 - `archive/README.md` — archived installers and legacy configurations.
 - `stow/README.md` — Stow package rules.
+- `stow/nvim/README.md` — Neovim layout, keymaps, LSP/Mason, and formatting workflow.
