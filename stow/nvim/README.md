@@ -65,6 +65,8 @@ Global options are in `config/options.lua`; filetype-specific indentation is in
 | `<leader>fr` | Recent files |
 | `<leader>fd` | Diagnostics |
 | `<leader>cf` | Format buffer |
+| `<leader>mp` | Toggle Markdown rendering |
+| `<leader>mP` | Markdown preview in a side buffer |
 | `<leader>xx` | Diagnostics list |
 | `<leader>xs` | Symbols |
 | `<leader>cd` | Line diagnostic float |
@@ -136,6 +138,22 @@ selection. The desired parsers are listed in `plugins/treesitter.lua` and are
 installed by `nvim-treesitter` when it first loads. Add a language to that list
 and run `:TSInstall <language>` if you do not want to wait for the next load.
 Use `:TSUpdate` to update installed parsers.
+
+## Markdown preview
+
+Markdown is rendered inside the buffer by `render-markdown.nvim`:
+
+```vim
+<leader>mp        " toggle rendered/raw Markdown
+<leader>mP        " rendered preview in a side buffer
+:RenderMarkdown toggle
+:RenderMarkdown preview
+```
+
+Telescope's preview pane is still raw text; open the file first, then use the
+Markdown keymaps. Image pixels, Mermaid diagrams, and LaTeX are not rendered by
+this plugin. Use Glow in kitty or a browser preview for images; render Mermaid
+to PNG before embedding it.
 
 ## Formatting
 

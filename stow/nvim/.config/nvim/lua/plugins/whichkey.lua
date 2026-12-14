@@ -11,6 +11,7 @@ return {
       { "<leader>c", group = "Code" },
       { "<leader>f", group = "Find" },
       { "<leader>g", group = "Git" },
+      { "<leader>m", group = "Markdown" },
       { "<leader>x", group = "Diagnostics" },
     },
   },
