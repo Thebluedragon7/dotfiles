@@ -65,7 +65,10 @@
   {
     "context": "Terminal",
     "bindings": {
-      "alt-shift-enter": "assistant::InlineAssist"
+      "alt-shift-enter": "assistant::InlineAssist",
+      // Forward to terminal apps
+      "ctrl-t": ["terminal::SendKeystroke", "ctrl-t"],
+      "ctrl-p": ["terminal::SendKeystroke", "ctrl-p"]
     }
   },
   {
